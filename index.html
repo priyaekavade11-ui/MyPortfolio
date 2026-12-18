@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priya Ekavade | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-badge">PE</span>
+        <span class="logo-text">Priya Ekavade </span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Home / Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill">B.Tech CSE • Semester I</span>
+        <h1>Hi, I'm <span class="accent">Priya Ekavade</span></h1>
+        <p class="subtitle">
+          First-Year Computer Science &amp; Engineering student at Indira University, Pune. 
+          Passionate about C Programming, Generative AI, IoT prototyping, and building clean web apps.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="type her github https://github.com/priyaekavade11-uiid" target="_blank" rel="noopener">GitHub</a>
+          <span>•</span>
+          <a href="https://www.linkedin.com/in/priya-ekavade-678712437" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <!-- Update src to your exact photo filename in the repo -->
+        <img src="profile.jpg" alt="Priya Ekavade" class="profile-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="card about-card">
+        <p>
+          I am currently pursuing my First-Year B.Tech in Computer Science and Engineering (Semester I) 
+          at <strong>Indira University, Pune</strong>. I enjoy turning classroom concepts into practical, 
+          user-friendly projects—from writing structured C programs and Arduino IoT circuits to exploring 
+          Generative AI tools and responsive web development.
+        </p>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="label">College</span>
+            <span class="value">Indira University, Pune</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Program</span>
+            <span class="value">B.Tech CSE (Sem I)</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Focus Areas</span>
+            <span class="value">C Programming, GenAI, Web &amp; IoT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="cards-grid">
+        <div class="card skill-card">
+          <h3>C Programming</h3>
+          <p>Problem solving using loops, arrays, functions, strings, and structures (<code>struct</code>).</p>
+        </div>
+        <div class="card skill-card">
+          <h3>Generative AI</h3>
+          <p>Prompt engineering, AI-assisted workflows, and integrating GenAI into student mini-projects.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>Digital Productivity Tools</h3>
+          <p>Google Forms, Sheets, Apps Script automation, Docs, and presentation design.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>Web &amp; IoT Basics</h3>
+          <p>HTML, CSS, JavaScript, GitHub Pages, Arduino Uno, IR sensors, Servo motors, and I2C LCD.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="cards-grid projects-grid">
+        <!-- Project 1: GenAI / Smart Parking -->
+        <article class="card project-card">
+          <span class="tag">GenAI &amp; IoT Mini Project</span>
+          <h3>Smart Parking Slot Indicator</h3>
+          <p>
+            A physical prototype using an Arduino Uno, entry/exit IR sensors, a servo motor barrier, 
+            and a 16x2 I2C LCD to track vacant and occupied parking slots in real time.
+          </p>
+          <div class="media-grid">
+            <figure class="media-box">
+              <!-- Update src to your exact poster filename -->
+              <img src="poster.png" alt="Smart Parking Slot Indicator Poster" />
+              <figcaption>Project Poster</figcaption>
+            </figure>
+            <figure class="media-box">
+              <!-- Update src to your exact video filename -->
+              <video controls preload="metadata">
+                <source src="demo.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              <figcaption>Demo Video</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Project 2: Task Management -->
+        <article class="card project-card">
+          <span class="tag">Mini Project</span>
+          <h3>Personalized Task Management</h3>
+          <p>
+            Designed to increase daily student productivity by organizing priorities, deadlines, 
+            and study tasks in a clear, structured workflow.
+          </p>
+        </article>
+
+        <!-- Project 3: GetSetGo -->
+        <article class="card project-card">
+          <span class="tag">Web App</span>
+          <h3>GetSetGo Travel Planner</h3>
+          <p>
+            An interactive web-based AI-assisted travel itinerary planner featuring a boarding-pass 
+            style input card, cost breakdowns, and non-repeating daily plans.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Certifications &amp; Coursework</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Generative AI &amp; Digital Productivity</h3>
+          <p>Hands-on coursework covering AI-assisted workflow automation (Google Sheets &amp; Apps Script).</p>
+        </div>
+        <div class="card">
+          <h3>GitHub Workshop</h3>
+          <p>Version control fundamentals and deploying static sites with GitHub Pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="card contact-card">
+        <p class="contact-intro">
+          Have a question or want to collaborate? Send a message below or connect on
+          <a href="https://github.com/priyaekavade11-ui" target="_blank" rel="noopener">GitHub</a> /
+          <a href="https://www.linkedin.com/in/priya-ekavade-678712437" target="_blank" rel="noopener">LinkedIn</a>.
+        </p>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Priya Ekavade. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
